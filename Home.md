@@ -2,6 +2,7 @@
 
 ## Os pré-requisitos
 1- Visual Studio (estou usando o Community 2015, mas vou testar com o VS Code (que é a versão para o linux))
+
 2- Xamarin (é uma plataforma da Microsoft para desenvolver apps usando C#)
 
 ## Rodar
