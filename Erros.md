@@ -1,7 +1,9 @@
 # Erros
 
-* Caso apareça o erro:
 
-`The operation could not be completed. Tthe parameter is incorrect.`
+1- `The operation could not be completed. Tthe parameter is incorrect.`
 
-1- A solução é deletar o arquivo .suo que deve estar dentro da pasta .vs (que é oculta)
+ A solução é
+* Deletar o arquivo `.suo` que deve estar dentro da pasta `.vs` (que é oculta).
+
+* Como nesse link [aqui](http://stackoverflow.com/questions/9079466/visual-studio-popup-the-operation-could-not-be-completed).
